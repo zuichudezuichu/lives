@@ -1427,14 +1427,14 @@
     "api.htpan.net"
   ],
   "lives": [
-    {
-      "name": "综合直播",
+        {
+      "name": "精选直播",
       "type": 0,
       "playerType": 2,
-      "url": "http://193.123.86.190:14888/TV/iptv.php",
-      "ua": "bingcha/1.1 (mianfeifenxiang) "
-    },
-    {
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zuichudezuichu/lives/main/lives.txt",
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://epg.112114.xyz/logo/{name}.png"
+    },{
       "name": "IPV6直播",
       "type": 0,
       "playerType": 2,
